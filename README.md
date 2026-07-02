@@ -320,15 +320,6 @@ Hydrotest-Data-Analytics/
 
 ---
 
-# 📸 Project Screenshots
-
-## Hydrotest Dashboard
-
-> Add your dashboard screenshot here.
-
-```
-Images/Dashboard.png
-```
 
 ---
 
@@ -344,32 +335,6 @@ Images/Dashboard.png
 ```
 Charts/
 ```
-
----
-
-# 🎥 Project Walkthrough Video
-
-A complete walkthrough covering:
-
-- Project Overview
-- Hydrotesting Methodology
-- Dataset Description
-- Excel Data Cleaning
-- SQL Analysis
-- Statistical Analysis
-- Engineering Insights
-- Root Cause Analysis
-- Recommendations
-
-📹 **Video Location**
-
-```
-Walkthrough Video/Hydrotest Project Walkthrough.mp4
-```
-
-*(You can also upload the walkthrough to YouTube and include the link here.)*
-
----
 
 # 📈 Project Outcome
 
